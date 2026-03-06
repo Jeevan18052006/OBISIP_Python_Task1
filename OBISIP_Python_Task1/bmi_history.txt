@@ -1,0 +1,6 @@
+Male,54.0,100.0,54.0,Obese
+Male,59.0,120.0,41.0,Obese
+Male,65.0,170.0,22.5,Normal
+Male,50.0,180.0,15.4,Underweight
+Male,65.0,170.0,22.5,Normal
+Male,50.0,195.0,13.1,Underweight
